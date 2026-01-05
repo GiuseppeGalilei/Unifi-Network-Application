@@ -94,6 +94,10 @@ for container_name in "${container_names[@]}"; do
     fi
 done
 
+cp $tmp_dir/docker-compose.yml $path/docker-compose.yml
+cp $tmp_dir/.env $path/.env
+
+cd $path
 docker compose up -d
 
 # Check the exit code of the previous command
