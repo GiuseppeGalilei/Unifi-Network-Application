@@ -2,7 +2,7 @@ name: unifi-network-application
 services:
   unifi-db:
     container_name: unifi-db
-    image: docker.io/mongo:3.6
+    image: docker.io/mongo:8.2
     environment:
       - PGID=1000
       - PUID=1000
